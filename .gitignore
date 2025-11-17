@@ -1,0 +1,21 @@
+# Arquivos de cache e compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pastas de ambiente virtual
+venv/
+env/
+.venv/
+
+# Arquivos de dados e logs específicos do projeto
+# É uma boa prática não versionar arquivos de dados brutos ou logs
+*.log
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
+
+# Arquivos de dependências
+*.egg-info/
